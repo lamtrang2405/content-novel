@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Content Novel — AI Story Pipeline</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="hero-badge">AI content pipeline</div>
+      <h1>Content Novel</h1>
+      <p class="hero-tagline">
+        Generate <strong>novels</strong>, <strong>audio dramas</strong>, or <strong>short drama videos</strong> in one place.
+        Pick your output, set your language, run the pipeline.
+      </p>
+      <div class="hero-actions">
+        <a href="https://github.com/lamtrang2405/content-novel" class="btn btn-primary">View on GitHub</a>
+        <a href="https://github.com/lamtrang2405/content-novel#readme" class="btn btn-secondary">README</a>
+      </div>
+    </header>
+
+    <section class="section">
+      <h2>Three output types</h2>
+      <p class="section-lead">Only the steps you need.</p>
+      <div class="cards">
+        <article class="card">
+          <span class="card-icon">📖</span>
+          <h3>AI Novel / Text Story</h3>
+          <p>Script only: story outline + chapter scene JSON.</p>
+          <ul>
+            <li>Step 1a: Master outline & characters</li>
+            <li>Step 1b: All chapters as JSON</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="card-icon">🎙️</span>
+          <h3>AI Audio</h3>
+          <p>Script + voiceover and BGM per chapter.</p>
+          <ul>
+            <li>Steps 1a + 1b (script)</li>
+            <li>Step 3: AI33 Pro TTS + BGM</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="card-icon">🎬</span>
+          <h3>AI Drama</h3>
+          <p>Full short drama: images, audio, final MP4 with subtitles.</p>
+          <ul>
+            <li>Steps 1a, 2a, 1b, 2b, 3, 4, 5</li>
+            <li>Output: MP4 per chapter, 9:16</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Features</h2>
+      <ul class="features">
+        <li><strong>Story language</strong> — Vietnamese or English</li>
+        <li><strong>Script AI</strong> — DeepSeek, Gemini, or OpenAI</li>
+        <li><strong>Image AI</strong> — Gemini Imagen or Grok</li>
+        <li><strong>Audio AI</strong> — AI33 Pro (VI / US / UK English)</li>
+        <li><strong>Video</strong> — FFmpeg Ken Burns + subtitles</li>
+        <li><strong>Web app</strong> — Next.js: add jobs, run pipeline, view logs</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Quick start</h2>
+      <div class="code-block">
+        <pre><code>git clone https://github.com/lamtrang2405/content-novel.git
+cd content-novel/webapp
+npm install
+npm run dev</code></pre>
+      </div>
+      <p class="muted">Open http://localhost:3000. Add API keys in Settings, then add jobs and run the pipeline.</p>
+    </section>
+
+    <section class="section">
+      <h2>API keys</h2>
+      <p class="section-lead">Configure in the web app (Settings). Keys stay in your browser.</p>
+      <ul class="features">
+        <li><strong>Script</strong> — DeepSeek, Gemini, or OpenAI</li>
+        <li><strong>Images</strong> — Gemini (Imagen) or Grok</li>
+        <li><strong>Audio</strong> — AI33 Pro</li>
+        <li><strong>FFmpeg</strong> — Local; no key</li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      <p><a href="https://github.com/lamtrang2405/content-novel">lamtrang2405/content-novel</a></p>
+    </footer>
+  </div>
+</body>
+</html>

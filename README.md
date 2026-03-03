@@ -1,6 +1,8 @@
 # Novel Content Automation Tool
 
-1-click pipeline: **DeepSeek → Grok → AI33 Pro → Kling AI → FFmpeg → MP4**
+1-click pipeline: **Script (DeepSeek/Gemini/OpenAI) → Images (Gemini/Grok) → Audio (AI33) → FFmpeg → MP4**
+
+📄 **Project page:** [GitHub Pages](https://lamtrang2405.github.io/content-novel/) — landing page for this tool.
 
 ## Folder Structure
 
