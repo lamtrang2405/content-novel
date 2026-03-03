@@ -1,0 +1,195 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0f0f1a;
+  --card: #16213e;
+  --card2: #1a1a2e;
+  --accent: #e94560;
+  --accent2: #7c3aed;
+  --green: #10b981;
+  --yellow: #f59e0b;
+  --red: #ef4444;
+  --text: #e2e8f0;
+  --sub: #94a3b8;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+/* ── Scrollbar ─────────────────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--card); }
+::-webkit-scrollbar-thumb { background: #334155; border-radius: 3px; transition: background 0.2s; }
+::-webkit-scrollbar-thumb:hover { background: #475569; }
+
+/* ── Page / tab transition ─────────────────────────────────────────────────── */
+@keyframes fadeSlideIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeSlideLeft {
+  from { opacity: 0; transform: translateX(-14px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes fadeSlideRight {
+  from { opacity: 0; transform: translateX(14px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+.anim-page {
+  animation: fadeSlideIn 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* ── Job card entrance ─────────────────────────────────────────────────────── */
+@keyframes cardIn {
+  from { opacity: 0; transform: translateY(16px) scale(0.98); }
+  to   { opacity: 1; transform: translateY(0)   scale(1); }
+}
+.anim-card {
+  animation: cardIn 0.32s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* ── Card expand ───────────────────────────────────────────────────────────── */
+@keyframes expandDown {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.anim-expand {
+  animation: expandDown 0.22s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* ── Modal ─────────────────────────────────────────────────────────────────── */
+@keyframes modalBackdrop {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes modalPanel {
+  from { opacity: 0; transform: translateY(20px) scale(0.96); }
+  to   { opacity: 1; transform: translateY(0)    scale(1); }
+}
+.anim-modal-backdrop {
+  animation: modalBackdrop 0.2s ease both;
+}
+.anim-modal-panel {
+  animation: modalPanel 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* ── Lightbox ──────────────────────────────────────────────────────────────── */
+@keyframes lightboxIn {
+  from { opacity: 0; transform: scale(0.92); }
+  to   { opacity: 1; transform: scale(1); }
+}
+.anim-lightbox {
+  animation: lightboxIn 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* ── Stat counter pop ──────────────────────────────────────────────────────── */
+@keyframes statPop {
+  0%   { transform: scale(1); }
+  40%  { transform: scale(1.18); }
+  100% { transform: scale(1); }
+}
+.anim-stat-pop {
+  animation: statPop 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* ── Shimmer skeleton ──────────────────────────────────────────────────────── */
+@keyframes shimmer {
+  0%   { background-position: -600px 0; }
+  100% { background-position:  600px 0; }
+}
+.shimmer {
+  background: linear-gradient(90deg, #1e293b 25%, #334155 50%, #1e293b 75%);
+  background-size: 600px 100%;
+  animation: shimmer 1.4s ease-in-out infinite;
+}
+
+/* ── Pulse ring (running indicator) ────────────────────────────────────────── */
+@keyframes pulseRing {
+  0%   { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.4); }
+  70%  { box-shadow: 0 0 0 8px rgba(245, 158, 11, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0); }
+}
+.anim-pulse-ring {
+  animation: pulseRing 1.8s ease-out infinite;
+}
+
+/* ── Progress bar shine ────────────────────────────────────────────────────── */
+@keyframes progressShine {
+  from { background-position: -200% center; }
+  to   { background-position:  200% center; }
+}
+.progress-shine {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255,255,255,0.18) 50%,
+    transparent 100%
+  );
+  background-size: 200% 100%;
+  animation: progressShine 1.6s linear infinite;
+}
+
+/* ── Sidebar nav active indicator slide ────────────────────────────────────── */
+@keyframes navSlide {
+  from { opacity: 0; transform: translateX(-6px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+.anim-nav-active {
+  animation: navSlide 0.2s ease both;
+}
+
+/* ── Pipeline step bounce ───────────────────────────────────────────────────── */
+@keyframes pipeStepIn {
+  from { opacity: 0; transform: scale(0.75) translateY(4px); }
+  to   { opacity: 1; transform: scale(1)    translateY(0); }
+}
+.anim-pipe-step {
+  animation: pipeStepIn 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* ── Empty state float ──────────────────────────────────────────────────────── */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-8px); }
+}
+.anim-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* ── Thumbnail reveal ───────────────────────────────────────────────────────── */
+@keyframes thumbReveal {
+  from { opacity: 0; transform: scale(0.9); }
+  to   { opacity: 1; transform: scale(1); }
+}
+.anim-thumb {
+  animation: thumbReveal 0.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* ── Button ripple ──────────────────────────────────────────────────────────── */
+.btn-ripple {
+  position: relative;
+  overflow: hidden;
+}
+.btn-ripple::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255,255,255,0.07);
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+.btn-ripple:active::after { opacity: 1; }
+
+/* ── Stagger children utility ───────────────────────────────────────────────── */
+.stagger > *:nth-child(1) { animation-delay: 0ms; }
+.stagger > *:nth-child(2) { animation-delay: 50ms; }
+.stagger > *:nth-child(3) { animation-delay: 100ms; }
+.stagger > *:nth-child(4) { animation-delay: 150ms; }
+.stagger > *:nth-child(5) { animation-delay: 200ms; }
+.stagger > *:nth-child(6) { animation-delay: 250ms; }
+.stagger > *:nth-child(7) { animation-delay: 300ms; }
+.stagger > *:nth-child(8) { animation-delay: 350ms; }

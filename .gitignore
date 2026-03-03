@@ -1,0 +1,26 @@
+# Dependencies
+webapp/node_modules/
+
+# Next.js
+webapp/.next/
+webapp/out/
+webapp/build/
+
+# Data / local state
+webapp/data/
+
+# Env and secrets
+.env
+.env.*
+
+# Misc
+.DS_Store
+*.pyc
+__pycache__/
+*.tsbuildinfo
+webapp/next-env.d.ts
+.vercel
+
+# Logs
+*.log
+npm-debug.log*
